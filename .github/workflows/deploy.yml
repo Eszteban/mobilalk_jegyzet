@@ -1,0 +1,42 @@
+name: Deploy Tananyag via Chroot FTP
+
+on:
+  push:
+    branches:
+      - main  # ha master ágat használsz, írd át arra
+
+jobs:
+  build-and-deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Forráskód letöltése
+        uses: actions/checkout@v4
+
+      - name: Python környezet beállítása
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: 'pip'
+
+      - name: MkDocs és Material téma telepítése
+        run: |
+          pip install mkdocs-material
+
+      - name: Statikus HTML generálása
+        # A --strict azonnal hibát dob, ha törött belső .md hivatkozás van
+        run: |
+          mkdocs build --strict
+
+      - name: Szinkronizálás az elszigetelt FTP mappába
+        uses: SamKirkland/FTP-Deploy-Action@v4.3.5
+        with:
+          server: ${{ secrets.FTP_SERVER }}
+          username: ${{ secrets.FTP_USERNAME }}
+          password: ${{ secrets.FTP_PASSWORD }}
+          # A lokálisan generált fájlok forrása:
+          local-dir: ./site/
+          # Mivel a felhasználó eleve a célmappába van zárva (chroot):
+          server-dir: ./
+          # Csak azokat a fájlokat tölti újra, amik ténylegesen változtak:
+          dangerous-clean-slate: false
+          dry-run: true

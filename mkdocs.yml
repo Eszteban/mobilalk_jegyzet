@@ -1,0 +1,63 @@
+site_name: Mobil Alkalmazásfejlesztés
+site_description: Egyetemi segédanyag és gyakorlati útmutatók
+site_author: Baranyai Brúnó
+
+theme:
+  name: material
+  language: hu
+  palette:
+    - scheme: default
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/brightness-7
+        name: Sötét mód
+    - scheme: slate
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/brightness-4
+        name: Világos mód
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.expand
+    - navigation.top
+    - content.code.copy
+    - search.suggest
+    - search.highlight
+
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.highlight:
+      anchor_linenums: true
+      line_spans: __span
+      pygments_lang_class: true
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.arithmatex:
+      generic: true
+
+extra_javascript:
+  - javascripts/mathjax.js
+  - https://unpkg.com/mathjax@3/es5/tex-mml-chtml.js
+
+nav:
+  - Bevezetés: index.md
+  - Kurzusinfók:
+    - Követelmények: basics/kovetelmenyek.md
+    - Copilot beszerzése: basics/copilot.md
+    - AI gyorstalpaló: basics/ai_prompt.md
+  - 1. gyakorlat: 1_design_philosophy_patterns.md
+  - 2. gyakorlat: 2_mobil_accessibility.md
+  - 3. gyakorlat: 3_components_lifecycle.md
+  - 4. gyakorlat: 4_architecture_navigation.md
+  - 5. gyakorlat: 5_state_reactivation.md
+  - 6. gyakorlat: 6_async_network_persistence.md
+  - 7. gyakorlat: 7_backend_services.md
+  - 8. gyakorlat: 8_security_authentication_permissions.md
+  - 9. gyakorlat: 9_test_ci_cd_launch.md
+  - Kiegészítés:
+    - CAP tétel: cap_theorem.md

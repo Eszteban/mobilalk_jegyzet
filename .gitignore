@@ -1,0 +1,17 @@
+# MkDocs kimeneti mappa (a lefordított HTML oldal)
+site/
+
+# Python virtuális környezet
+.venv/
+venv/
+ENV/
+
+# Python gyorsítótárak és lefordított bájtkód
+__pycache__/
+*.py[cod]
+
+# Környezeti változók vagy editor fájlok (ha vannak)
+.env
+.idea/
+.vscode/
+.DS_Store
