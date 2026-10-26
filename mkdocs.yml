@@ -19,13 +19,13 @@ theme:
         icon: material/brightness-4
         name: Világos mód
   features:
-    - navigation.tabs
     - navigation.sections
     - navigation.expand
     - navigation.top
     - content.code.copy
     - search.suggest
     - search.highlight
+    - navigation.tracking
 
 markdown_extensions:
   - admonition
