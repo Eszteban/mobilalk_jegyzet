@@ -40,4 +40,4 @@ jobs:
           server-dir: ./
           # Csak azokat a fájlokat tölti újra, amik ténylegesen változtak:
           dangerous-clean-slate: false
-          dry-run: true
+          dry-run: false
