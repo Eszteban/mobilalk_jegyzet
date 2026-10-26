@@ -4,7 +4,7 @@ Képzeld el, hogy megépítettél egy autót. Gyönyörű, a motor duruzsol. De 
 
 Ebben a leckében végigvesszük a tesztelés alapjait, az automatizált kiadási folyamatokat (CI/CD), a méréseket (Analytics) és a biztonságos élesítés (Launch) stratégiáit.
 
-## 1. A Tesztelés Művészete (Elmélet)
+## A Tesztelés Művészete (Elmélet)
 
 ### A Tesztelési Piramis (Testing Pyramid)
 
@@ -38,7 +38,7 @@ Amikor tesztelünk, sokszor nem akarjuk az igazi, lassú rendszereket (pl. egy v
 
 Lefényképezzük a kész felületet (UI), és minden újabb kódolásnál a rendszer összehasonlítja az új képet a régivel. Ha egy pixel is elcsúszott, szól (vizuális regresszió detektálás).
 
-## 2. CI/CD és a Deploy (A Futószalag)
+## CI/CD és a Deploy (A Futószalag)
 
 A modern fejlesztésben nem a saját gépünkről másolgatjuk a fájlokat a szerverre. Ezt automatizáljuk!
 
@@ -56,7 +56,7 @@ Amikor egy fejlesztő beküldi (commit) a kódját, egy szerver automatikusan le
 - **Feature flag ≠ branch**: Ne hozz létre minden apró módosításhoz külön kódfát (branch). Használj "Feature Flag"-eket (funkció-kapcsolókat), amikkel a kódban utólag, akár élesben is be/ki tudsz kapcsolni funkciókat a felhasználóknak.
 - **Deploy ≠ Release**: A kód feltöltése a szerverre (deploy) nem egyenlő azzal, hogy a felhasználók látják is a funkciót (release). A kettő a Feature Flagekkel szétválasztható!
 
-## 3. Mérés, Analitika és Kísérletezés
+## Mérés, Analitika és Kísérletezés
 
 Ha kiadtad az appot, tudnod kell, mit csinálnak a userek. Sose tippelj, mindig mérj!
 
@@ -82,7 +82,7 @@ Példával elmagyarázva: A látogatók egyik fele véletlenszerűen az eredeti 
 Soha ne adj ki frissítést egyszerre 100%-nak! Használj Staged rollout (fokozatos bevezetés) tervet:
 Először csak a felhasználók 1%-a kapja meg a frissítést. -> Figyeled a hibákat (monitoring) -> Ha minden jó, mehet 10%-ra -> 50% -> 100%.
 
-## 4. Eszközök a gyakorlatban (Platform specifikumok)
+## Eszközök a gyakorlatban (Platform specifikumok)
 
 Ezek azok a konkrét technológiák, amikkel a fenti elméletet megvalósítják a különböző platformokon.
 
@@ -109,7 +109,7 @@ Ezek azok a konkrét technológiák, amikkel a fenti elméletet megvalósítják
 - **Haladó Analitika**: Mixpanel, Amplitude (profi eszközök funnel és cohort analízisre).
 - **Feature Flag & Kísérletezés**: LaunchDarkly, Split.io, ConfigCat (magyar alapítású!).
 
-## Vibe Coding & Checklist: Így dolgozz okosan!
+## Vibe Coding & Checklist
 
 Vibe Coding Folyamat a gyakorlatban:
 Kéred az AI-t: "Írj teszteket ehhez a kódhoz" -> Te végzel egy Coverage (kódlefedettség) ellenőrzést -> Bekötöd egy GitHub Actions pipeline-ba, ami a következőképpen néz ki: Lint (kódstílus ellenőrzés) -> Test -> Build -> Deploy. Közben beégeted az analitikát a kódba: screen view (képernyőmegtekintések) és funnel (tölcsér) eseményeket.
@@ -124,19 +124,19 @@ Kéred az AI-t: "Írj teszteket ehhez a kódhoz" -> Te végzel egy Coverage (kó
 
 ## Példa AI Prompt-ok
 
-### Tesztek írásához (A Pyramid szabály betartásával)
+Tesztek írásához (A Pyramid szabály betartásával)
 
-- "Itt a <Függvény_neve> kódom. Kérlek, írj hozzá gyorsan lefutó Unit teszteket Jest/JUnit segítségével. Ne használj E2E megközelítést, fókuszálj az edge case-ekre (szélsőértékekre). Használj Mock-ot az adatbázis híváshoz."
+> "Itt a <Függvény_neve> kódom. Kérlek, írj hozzá gyorsan lefutó Unit teszteket Jest/JUnit segítségével. Ne használj E2E megközelítést, fókuszálj az edge case-ekre (szélsőértékekre). Használj Mock-ot az adatbázis híváshoz."
 
-### Analitika implementálásához
+Analitika implementálásához
 
-"Készíts egy Event Taxonomy tervet egy webshop kosár folyamatához. Definiáld az események neveit (kígyó_betűvel, pl: add_to_cart) és az azokhoz tartozó kötelező property-ket."
+> "Készíts egy Event Taxonomy tervet egy webshop kosár folyamatához. Definiáld az események neveit (kígyó_betűvel, pl: add_to_cart) és az azokhoz tartozó kötelező property-ket."
 
-### GitHub Actions CI setupolásához:
+GitHub Actions CI setupolásához:
 
-"Írj nekem egy GitHub Actions .yml konfigurációs fájlt egy Node.js (vagy Android/iOS) projekthez. A pipeline tartalmazzon lintinget, fussa le a unit teszteket, és ha minden zöld, csináljon egy buildet."
+> "Írj nekem egy GitHub Actions .yml konfigurációs fájlt egy Node.js (vagy Android/iOS) projekthez. A pipeline tartalmazzon lintinget, fussa le a unit teszteket, és ha minden zöld, csináljon egy buildet."
 
-## Források
+## Irodalomjegyzék
 
 - [Martin Fowler - The Practical Test Pyramid](https://martinfowler.com/articles/practical-test-pyramid.html): A tesztelési piramis alapkönyve/cikke.
 - [Atlassian CI/CD Guide](atlassian.com/continuous-delivery): Kiváló, közérthető leírás a folyamatos integrációról és szállításról.

@@ -42,20 +42,25 @@ Bár az elvek ugyanazok, minden rendszernek megvannak a saját "szerszámai".
 
 Ha otthon gyakorolsz, használd az alábbi  promptokat (utasításokat), hogy az AI segítsen betartani a tanult elveket. Másold be a kódodat, és fűzd hozzá az alábbiak egyikét:
 
-1. Az Unidirectional Data Flow (UDF) ellenőrzése
-"Nézd meg ezt a [Platform: Android/iOS/Flutter] komponenst! Megfelel az UDF elvnek? Keresd meg, hogy a state kizárólag lefelé áramlik-e, az események pedig felfelé. Ha találsz közvetlen state-módosítást a UI-ban, javasolj State Hoisting megoldást!"
+Az Unidirectional Data Flow (UDF) ellenőrzése
 
-2. Memóriaszivárgás és Lifecycle detektálása
-"Ebben a kódrészletben használok egy reaktív streamet (pl. Flow, Combine, Stream). Ellenőrizd, hogy megfelelően kezelve van-e a feliratkozás életciklusa! Fennáll a memóriaszivárgás veszélye, ha a komponens megsemmisül? Ha igen, javítsd ki a megfelelő lifecycle-aware operátorral."
+> "Nézd meg ezt a [Platform: Android/iOS/Flutter] komponenst! Megfelel az UDF elvnek? Keresd meg, hogy a state kizárólag lefelé áramlik-e, az események pedig felfelé. Ha találsz közvetlen state-módosítást a UI-ban, javasolj State Hoisting megoldást!"
 
-3. Redundáns adatok (Derived State) kiszűrése
-"Ebben a ViewModel-ben több változót is tárolok. Van köztük olyan, ami valójában egy másik state-ből is kiszámolható (derived state)? Ha igen, mutasd meg, hogyan tudnám transzformációval (pl. map, derivedStateOf, computed property) előállítani ahelyett, hogy külön változóként frissíteném!"
+Memóriaszivárgás és Lifecycle detektálása
 
-4. Single Source of Truth audit
-"Vizsgáld meg az adatkezelésemet! Van olyan pont, ahol ugyanaz az információ két különböző helyen van tárolva (pl. lokális változóban és a globális state-ben is)? Segíts egységesíteni a forrást (SSOT), hogy ne tudjanak szinkronizációs hibák fellépni."
+> "Ebben a kódrészletben használok egy reaktív streamet (pl. Flow, Combine, Stream). Ellenőrizd, hogy megfelelően kezelve van-e a feliratkozás életciklusa! Fennáll a memóriaszivárgás veszélye, ha a komponens megsemmisül? Ha igen, javítsd ki a megfelelő lifecycle-aware operátorral."
 
-5. "Anti-pattern" vadászat
-"Viselkedj úgy, mint egy szigorú Senior Mobile Developer! Keresd meg a kódomban azokat a részeket, amik 'over-engineered' megoldások (pl. globális state-be kényszerített tisztán lokális UI logika). Javasolj egyszerűbb, tisztább megközelítést!"
+Redundáns adatok (Derived State) kiszűrése
+
+> "Ebben a ViewModel-ben több változót is tárolok. Van köztük olyan, ami valójában egy másik state-ből is kiszámolható (derived state)? Ha igen, mutasd meg, hogyan tudnám transzformációval (pl. map, derivedStateOf, computed property) előállítani ahelyett, hogy külön változóként frissíteném!"
+
+Single Source of Truth audit
+
+> "Vizsgáld meg az adatkezelésemet! Van olyan pont, ahol ugyanaz az információ két különböző helyen van tárolva (pl. lokális változóban és a globális state-ben is)? Segíts egységesíteni a forrást (SSOT), hogy ne tudjanak szinkronizációs hibák fellépni."
+
+"Anti-pattern" vadászat
+
+> "Viselkedj úgy, mint egy szigorú Senior Mobile Developer! Keresd meg a kódomban azokat a részeket, amik 'over-engineered' megoldások (pl. globális state-be kényszerített tisztán lokális UI logika). Javasolj egyszerűbb, tisztább megközelítést!"
 
 ## Összegzés és jótanács
 

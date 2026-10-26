@@ -77,9 +77,9 @@ Egy profi app nem omlik össze, ha éppen a metró alagútjában nyomogatjuk. Az
 
 ## AI Promptok
 
-- "Generálj egy [PLATFORM: Android/iOS/Flutter] kódot egy REST API híváshoz, amely kezeli a Loading, Success és Error állapotokat egy Sealed Class/Enum segítségével. Implementálj egy egyszerű Retry logikát is!"
-- "Írj egy Repository osztályt, ami megvalósítja a Cache-Aside stratégiát: először a helyi adatbázisban (pl. Room/SwiftData) keresi az adatot, ha nincs ott, letölti a hálózatról és elmenti a cache-be."
-- "Magyarázd el példakóddal, hogyan tudok Race Condition-t elkerülni, ha egy felhasználó túl gyorsan kattint egymás után egy 'Küldés' gombra [PLATFORM] környezetben."
+> "Generálj egy [PLATFORM: Android/iOS/Flutter] kódot egy REST API híváshoz, amely kezeli a Loading, Success és Error állapotokat egy Sealed Class/Enum segítségével. Implementálj egy egyszerű Retry logikát is!"
+> "Írj egy Repository osztályt, ami megvalósítja a Cache-Aside stratégiát: először a helyi adatbázisban (pl. Room/SwiftData) keresi az adatot, ha nincs ott, letölti a hálózatról és elmenti a cache-be."
+> "Magyarázd el példakóddal, hogyan tudok Race Condition-t elkerülni, ha egy felhasználó túl gyorsan kattint egymás után egy 'Küldés' gombra [PLATFORM] környezetben."
 
 ## Irodalomjegyzék
 

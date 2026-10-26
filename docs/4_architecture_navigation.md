@@ -40,9 +40,17 @@ A tiszta kódhoz hozzátartozik, hogyan áramlik az adat és hogyan mozog a felh
 
 Ha van egy óriási fájlod, ne próbáld egyszerre kijavítani. Használd az AI-t fokozatosan:
 
-- Analízis: *"Itt egy 700 soros fájl. Kérlek, csoportosítsd a benne lévő metódusokat funkció szerint (pl. UI frissítés, hálózati kérés, adatvalidáció)!"*
-- Kiemelés (Extraction): *"Hozd létre a ValidationUseCase osztályt a fájlban található validációs logikából!"*
-- Helyettesítés: *"Írd át az eredeti fájlt úgy, hogy az új ValidationUseCase-t használja ahelyett, hogy maga végezné a számítást!"*
+- Analízis
+
+> "Itt egy 700 soros fájl. Kérlek, csoportosítsd a benne lévő metódusokat funkció szerint (pl. UI frissítés, hálózati kérés, adatvalidáció)!"
+
+- Kiemelés (Extraction)
+
+> "Hozd létre a ValidationUseCase osztályt a fájlban található validációs logikából!"
+
+- Helyettesítés:
+
+> "Írd át az eredeti fájlt úgy, hogy az új ValidationUseCase-t használja ahelyett, hogy maga végezné a számítást!"
 
 ## Irodalomjegyzék
 
