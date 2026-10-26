@@ -20,7 +20,8 @@ jobs:
 
       - name: MkDocs és Material téma telepítése
         run: |
-          pip install mkdocs-material
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
 
       - name: Statikus HTML generálása
         # A --strict azonnal hibát dob, ha törött belső .md hivatkozás van
